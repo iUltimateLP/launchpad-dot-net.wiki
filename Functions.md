@@ -44,3 +44,20 @@ Clears all LEDs.
 
 **How to use:**  
 `lint.clearAllLEDs(); //Clears all LEDs (same as putting their velocity to zero.)`
+___
+### ledToMidiNote
+Returns the note on the piano which is equilavent to the LED you input.  
+**Parameters:**  
+ x: LEDs X coordinate  
+ y: LEDs Y coordinate   
+
+**How to use:**  
+`Midi.Pitch myNote = lint.ledToMidiNote(5, 2); //Returns the equilavent note`
+___
+### midiNoteToLED
+Returns the note on the piano which is equilavent to the LED you input.  
+**Parameters:**  
+ P: The note to convert *(Midi.Pitch type!)*
+
+**How to use:**  
+`int[] myLED = lint.midiNoteToLed(Midi.Pitch.A5); //Returns the equilavent led coordinates for the tone A5`
