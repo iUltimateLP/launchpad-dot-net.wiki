@@ -1,0 +1,46 @@
+### connect
+Use this function to connect with the Launchpad   
+**Parameters:**  
+ None
+
+**How to use:**  
+`Interface lint = new Interface();`   
+`lint.connect( Interface.getConnectedLaunchpads()[0] ); //Connects with your Launchpad`
+____
+### disconnect
+Use this function to disconnect with the Launchpad   
+**Parameters:**  
+ None
+
+**How to use:**  
+`lint.disconnect( Interface.getConnectedLaunchpads()[0] ); //Disconnects with your Launchpad`
+____
+### setLED
+This function can be used to set the color of a specific LED.   
+**Parameters:**  
+ x: The X coordinate of the LED   
+ y: The Y coordinate of the LED   
+ velo: The velocity index for the color (see programmers manual of your launchpad)   
+
+**How to use:**  
+`lint.setLED(5, 5, 127); //Sets the LED at position X=5;Y=5 to orange.`
+___
+### fillLEDs
+With this function you can fill a rectangle by giving start and end coordinates.   
+**Parameters:**  
+ startX: The X coordinate for the start   
+ startY: The Y coordinate for the start   
+ endX: The X coordinate for the end   
+ endY: The Y coordinate for the end   
+ velo: The velocity index for the color   
+
+**How to use:**  
+`lint.fillLEDs(2, 2, 5, 5, 50); //Creates a purple rectangle from 2;2 to 5;5`
+___
+### clearAllLEDs()
+Clears all LEDs.   
+**Parameters:**  
+ None
+
+**How to use:**  
+`lint.clearAllLEDs(); //Clears all LEDs (same as putting their velocity to zero.)`
