@@ -37,7 +37,7 @@ With this function you can fill a rectangle by giving start and end coordinates.
 **How to use:**  
 `lint.fillLEDs(2, 2, 5, 5, 50); //Creates a purple rectangle from 2;2 to 5;5`
 ___
-### clearAllLEDs()
+### clearAllLEDs
 Clears all LEDs.   
 **Parameters:**  
  None
